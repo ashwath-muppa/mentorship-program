@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- The site as plain text, for language models (written by src/llms.js) -->
+    <link rel="describedby" type="text/plain" href="/llms.txt" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
@@ -51,6 +53,10 @@
       FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
     -->
     <div id="root"></div>
+    <noscript>
+      <p>Next In Research is a free, student-run summer research mentorship program for middle schoolers.</p>
+      <p>This website needs JavaScript. You can read it as plain text at <a href="/llms.txt">nextinresearch.org/llms.txt</a>.</p>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
   </html>

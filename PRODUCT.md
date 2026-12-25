@@ -44,7 +44,7 @@ Near-peer research mentorship at a scale and price no formal program matches: cu
 
 **Live surfaces:** Home (`/`), the Cohort One archive (`/cohort-one` with subpages Symposium & Gallery, Student Projects, Workshops, Schedule (2026), The Summer), Team, News, Get Involved (Back Cohort Two), FAQ, Contact. Legacy paths (`/workshops`, `/schedule`, `/summerschedule`, `/students`, `/timeline`, `/team-and-mentors`, `/apply`) redirect.
 
-**Stack:** React 18 + Vite 5 + Tailwind 3, Framer Motion, lucide-react. Components live in `src/App.jsx` with a hand-rolled path→page router; Cohort One facts, press, and photo lists live in `src/data/cohortOne.js`. Deployed on Vercel with SPA rewrites (`vercel.json`, `public/_redirects`). All content is hardcoded — no CMS, backend, database, or auth.
+**Stack:** React 18 + Vite 5 + Tailwind 3, Framer Motion, lucide-react. Components live in `src/App.jsx` with a hand-rolled path→page router; Cohort One facts, press, and photo lists live in `src/data/cohortOne.js`; pages, FAQ, team, and workshops live in `src/data/site.js`. Each build also writes `/llms.txt` and a Markdown copy of every page from that same data, for language models (`src/llms.js`). Deployed on Vercel with SPA rewrites (`vercel.json`, `public/_redirects`). All content is hardcoded — no CMS, backend, database, or auth.
 
 **Terminology:** "Next In Research" is the program name (the symposium flyer and Virginia Tech style it "NextInResearch"). Program stages are Plan / Build / Publish. The founders are "program directors" (older copy says "coordinators"). Mentors are described by rising grade.
 

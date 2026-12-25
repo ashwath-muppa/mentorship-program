@@ -218,6 +218,12 @@ export const WAYS_TO_HELP = [
   },
 ];
 
+export const JOIN_COHORT_TWO = {
+  title: "Join Cohort Two",
+  body: "Middle schoolers entering grades 6–8: applications open in spring 2027. No experience required — most of Cohort One had never done research before.",
+  subject: "Cohort Two applications",
+};
+
 export const THANKS = [
   { name: "Virginia Tech Institute for Advanced Computing", note: "hosted the symposium in Alexandria" },
   { name: "Dr. Jim Egenrieder", note: "Director, Virginia Tech Thinkabit Lab" },
